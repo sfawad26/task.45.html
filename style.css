@@ -1,0 +1,94 @@
+.d1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2e2e2e;
+  color: #fff;
+  padding: 10px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.d2 {
+  display: flex;
+  align-items: center;
+}
+
+.para1 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.para2{
+  color: green;
+}
+
+.para3 {
+  margin-left: 15px;
+  position: relative;
+  top: px;
+  color: #b3b3b3;
+  font-size: 14px;
+}
+
+.d3 {
+  display: flex;
+  align-items: center;
+}
+
+.d3 i {
+  margin-left: 20px;
+  color: #999;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.d4 {
+  background-color: #7ed957;
+  padding: 10px;
+  
+}
+
+.d4 i {
+  color: white;
+}
+
+.d5 {
+  background-image: url(hero-img.png.webp);
+  height: 600px;
+  width: 100%;
+  background-color: rgb(4, 0, 255);
+  margin-top: -50px;
+  box-sizing: border-box;
+}
+
+.para4 {
+  color: #fff;
+  font-size: 70px;
+  padding-top: 200px;
+  padding-left: 40px;
+}
+
+.d6 {
+  height: 400px;
+  width: 600px;
+}
+
+.para5 {
+  color: white;
+  padding-left: 40px;
+}
+
+.para6 {
+  color: white;
+  margin-top: -15px;
+  padding-left: 40px;
+}
+
+button {
+  height: 40px;
+  border-radius: 20px;
+  background-color: palevioletred;
+  width: 130px;
+  border-color: palevioletred;
+  margin-left: 40px;
+}
